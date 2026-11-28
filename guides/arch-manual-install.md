@@ -289,7 +289,7 @@ $ sed -i 's/^# *Server/Server/' /etc/pacman.d/mirrorlist.backup
 $ rankmirrors -n 6 /etc/pacman.d/mirrorlist.backup > /etc/pacman.d/mirrorlist
 ```
 
-#### 4.3 Setting up audio service:\
+#### 4.4 Setting up audio service:
 
 1. Installing package:
 ```
@@ -301,7 +301,7 @@ $ sudo pacman -S wireplumber pavucontrol pipewire-alsa pipewire-audio pipewire-j
 $ systemctl --user enable --now pipewire pipewire-pulse wireplumber
 ```
 
-#### 4.4 Installing git and AUR helper (yay)
+#### 4.5 Installing git and AUR helper (yay)
 
 1. Install git using:
 ```
@@ -314,3 +314,15 @@ $ git clone https://aur.archlinux.org/yay.git
 cd yay
 makepkg -si
 ```
+
+Ohh well, Arch is installed now and you can the do the other stuff on you own now.\
+I can't provide steps for further stuff because from at this point, everything depends on personal preference like what software you want to use.\
+For the WM, I use MangoWM. You can check out my dotfiles if you want to install it or want reference for configuration.\
+https://github.com/Venomous27/superior-mango-dotfiles
+
+<details>
+<summary>Reference</summary>
+Arch Wiki: https://wiki.archlinux.org/title/Installation_guide
+Duck.ai: https://duck.ai/
+DenshiVideo: https://www.youtube.com/watch?v=68z11VAYMS8
+</details>
