@@ -322,9 +322,7 @@ https://github.com/Venomous27/superior-mango-dotfiles
 
 <details>
 <summary>Reference</summary>
-Arch Wiki: https://wiki.archlinux.org/title/Installation_guide
-
-Duck.ai: https://duck.ai/
-
+Arch Wiki: https://wiki.archlinux.org/title/Installation_guide <br>
+Duck.ai: https://duck.ai/ <br>
 DenshiVideo: https://www.youtube.com/watch?v=68z11VAYMS8
 </details>
