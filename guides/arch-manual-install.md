@@ -315,10 +315,42 @@ cd yay
 makepkg -si
 ```
 
+#### 4.6 Enable multilib repo
+
+1. Edit /etc/pacman.conf and uncomment these lines:
+```
+[multilib]
+Include = /etc/pacman.d/mirrorlist
+```
+
+2. Update system:
+```
+# pacman -Syu
+```
+
+#### 4.7 Installing Nvidia drivers
+
+```
+# pacman -S nvidia-open-dkms nvidia-utils nvidia-settings lib32-nvidia-utils
+```
+
+#### 4.8 Setup power management
+
+1. Install power-profiles-daemon
+```
+# pacman -S power-profiles-daemon
+```
+
+2. Start system service:
+```
+# systemctl enable --now power-profiles-daemon.service
+```
+
 Ohh well, Arch is installed now and you can the do the other stuff on your own now.\
 I can't provide steps for further stuff because from at this point, everything depends on personal preference like what software you want to use.\
 For the WM, I use MangoWM. You can check out my dotfiles if you want to install it or want reference for configuration.\
 https://github.com/Venomous27/superior-mango-dotfiles
+
 
 <details>
 <summary>Reference</summary>
