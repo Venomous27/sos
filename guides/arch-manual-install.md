@@ -315,7 +315,7 @@ cd yay
 makepkg -si
 ```
 
-Ohh well, Arch is installed now and you can the do the other stuff on you own now.\
+Ohh well, Arch is installed now and you can the do the other stuff on your own now.\
 I can't provide steps for further stuff because from at this point, everything depends on personal preference like what software you want to use.\
 For the WM, I use MangoWM. You can check out my dotfiles if you want to install it or want reference for configuration.\
 https://github.com/Venomous27/superior-mango-dotfiles
@@ -323,6 +323,8 @@ https://github.com/Venomous27/superior-mango-dotfiles
 <details>
 <summary>Reference</summary>
 Arch Wiki: https://wiki.archlinux.org/title/Installation_guide
+
 Duck.ai: https://duck.ai/
+
 DenshiVideo: https://www.youtube.com/watch?v=68z11VAYMS8
 </details>
