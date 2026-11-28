@@ -14,7 +14,7 @@ Download ISO file from https://archlinux.org/download
 Plug in the USB and get the it's using:
 ```
 $ lsblk`
-``
+```
 
 #### 1.4 Flash the ISO onto USB using:
 ```
@@ -312,4 +312,5 @@ $ sudo pacman -S git
 ```
 $ git clone https://aur.archlinux.org/yay.git
 cd yay
-makepkg -si```
+makepkg -si
+```
