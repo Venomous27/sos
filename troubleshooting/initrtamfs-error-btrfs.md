@@ -1,6 +1,6 @@
 # Regenerating the initramfs via `mkinitcpio` gave the following error:
 
-> [!CAUTION]
+> [!NOTE]
 **only for BTRFS partition system**
 
 ## Command ran:

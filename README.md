@@ -16,8 +16,8 @@ Let's make internet a nice place and help each other.
 If you want to share any more info, change whatever I mention (in case if you know a *better way* to do it), change wiki structure or anyother stuff, you can open a issue or a PR.
 
 ## Table of Contents - Navigation
-- Guides
+### Guides
 1. [Manually installing Arch Linux](guides/arch-manual-install.md)
 
-- Troubleshooting
+### Troubleshooting
 1. [Regenerating the initramfs via mkinitcpio gives error - BTRFS system](troubleshooting/initrtamfs-error-btrfs.md)
