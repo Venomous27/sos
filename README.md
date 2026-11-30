@@ -17,4 +17,7 @@ If you want to share any more info, change whatever I mention (in case if you kn
 
 ## Table of Contents - Navigation
 - Guides
-1. [Manually Installing Arch Linux](guides/arch-manual-install.md)
+1. [Manually installing Arch Linux](guides/arch-manual-install.md)
+
+- Troubleshooting
+1. [Regenerating the initramfs via mkinitcpio gives error - BTRFS system](troubleshooting/initrtamfs-error-btrfs.md)
